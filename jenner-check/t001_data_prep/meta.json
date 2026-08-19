@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-02_s17-team-3_project1_data_preparation.sas",
+  "source_blob_sha": "a8de80616773f58d74827a92fac3afd7e9951bab",
+  "source_commit": "217bd8f934e75596eab1baaf22b4dc2f81f0c242",
+  "notes": "Builds the shared Baseball_Salaries_analytic_file used by all three data-analysis scripts. PROC HTTP/PROC IMPORT (fetching Baseball_Salaries.xlsx over the wire) replaced with an inline DATALINES step carrying the same 20-column schema and fabricated player rows; the duplicate check (PROC SORT NODUPKEY), the RETAIN/KEEP analytic-file build, and the descending PROC SORTs are unchanged from the source. Added a closing PROC PRINT so the captured run has visible output."
+}

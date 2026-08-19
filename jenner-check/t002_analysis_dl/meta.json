@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_dl",
+  "source_file": "STAT6250-02_s17-team-3_project1_data_analysis_by_DL.sas",
+  "source_blob_sha": "b0408057783cdeba780cab6fb185a61997c593ec",
+  "source_commit": "217bd8f934e75596eab1baaf22b4dc2f81f0c242",
+  "notes": "Home runs / batting average / RBIs research-question blocks (PROC SORT + PROC PRINT + TITLE/FOOTNOTE narrative) plus the overall PROC MEANS. The original %INCLUDEs the data-preparation file over a relative path; here the same 16-column analytic dataset is built inline from fabricated DATALINES instead so the bundle is a single self-contained script. Every PROC SORT/PRINT/MEANS/TITLE/FOOTNOTE statement is copied unchanged from the source file."
+}

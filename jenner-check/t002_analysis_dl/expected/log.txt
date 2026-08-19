@@ -1,0 +1,53 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Baseball_Salaries_analytic_file
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote Baseball_Salaries_analytic_file (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Baseball_Salaries_analytic_file
+
+NOTE: Read 20 rows from Baseball_Salaries_analytic_file.
+NOTE: Wrote Home_Runs_temp (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Baseball_Salaries_analytic_file
+
+NOTE: Read 20 rows from Baseball_Salaries_analytic_file.
+NOTE: Wrote Batting_Average_temp (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Baseball_Salaries_analytic_file
+
+NOTE: Read 20 rows from Baseball_Salaries_analytic_file.
+NOTE: Wrote RBIs_temp (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Average Salary for Baseball Players for the 1991-1992 Baseball Season.
+NOTE: Option FOOTNOTE1 changed to This number will be used to help answer the following three research questions regarding important baseball stats and salary amount..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: Who are the top 20 baseball players with the highest number of home runs?.
+NOTE: Option TITLE2 changed to Rationale: A home run is the flashiest and most impressive thing one can do in baseball, so more of these should increase your salary..
+NOTE: Option FOOTNOTE1 changed to The average salary for this dataset is 1248.53. While there are a couple outliers, most of the salaries are above 2000 with some even reaching 4000 and 5000. The top twenty players by home run numbers definitely have larger salaries. .
+NOTE: Option FOOTNOTE2 changed to This shows that if a baseball player can be skilled enough to hit many home runs, he has a great chance of increasing his salary..
+NOTE: PROC PRINT data=Home_Runs_temp
+
+NOTE: PROC PRINT completed: 20 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Who are the top 20 baseball players with the highest batting average?.
+NOTE: Option TITLE2 changed to Rationale: Batting average is generally considered the premier stat for hitters, so the batters with the highest averages should have higher salaries..
+NOTE: Option FOOTNOTE1 changed to Surprisingly, there are a good amount of players with Salaries under 1000 with high batting averages..
+NOTE: Option FOOTNOTE2 changed to However, I think that these are outliers and do not represent the best hitters since all but one of the players shown with salaries above 1000 are significantly above 1000, and thus, the average of 1248.53..
+NOTE: Option FOOTNOTE3 changed to I would say that the players shown with low salaries did not get many at bats which means less chances to lower their averages. Further analysis, such as removing players below a certain total base number might be necessary..
+NOTE: Option FOOTNOTE4 changed to Overall, I think there is a correlation between batting average and salary, but it is not as strong as the relationship with home runs.
+NOTE: PROC PRINT data=Batting_Average_temp
+
+NOTE: PROC PRINT completed: 20 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Who are the top 20 baseball players with the most RBIs?.
+NOTE: Option TITLE2 changed to Rationale: RBIs are how you score in baseball, so the players with more of these should have high salaries..
+NOTE: Option FOOTNOTE1 changed to Sorting by this statistic shows a better correlation than between salary and batting average..
+NOTE: Option FOOTNOTE2 changed to Very few players among the top 20 players by RBI numbers have salaries below 2000. On the contrary, a lot of them have salaries above 4000 and even one reaching 6000. These salaries are way above the average of 1248.53.
+NOTE: Option FOOTNOTE3 changed to Home Runs and RBI numbers have a better correlation to higher salaries than batting average..
+NOTE: PROC PRINT data=RBIs_temp
+
+NOTE: PROC PRINT completed: 20 observations printed, 3 variables

@@ -1,0 +1,104 @@
+                         Average Salary for Baseball Players for the 1991-1992 Baseball Season
+
+                                                  The MEANS Procedure
+
+ Variable             Mean
+ -------------------------
+ Salary       2589.4000000
+ -------------------------
+
+
+This number will be used to help answer the following three research questions regarding important baseball stats and salary amount.
+              Research Question: Who are the top 20 baseball players with the highest number of home runs?
+Rationale: A home run is the flashiest and most impressive thing one can do in baseball, so more of these should increase your salary.
+
+
+Player_ID    Player_Name  Salary  Home_Runs
+---------  -------------  ------  ---------
+        1  J.Marsh          3300         31
+       11  N.Kowalczyk      5900         26
+        8  K.Boudreau       4100         22
+       17  C.Beaumont       4600         21
+       20  Y.Trentham       3980         20
+       15  G.Pemberton      3420         19
+        2  T.Whitfield      2600         18
+        3  R.Colton         2500         17
+        9  A.Feathering     3750         16
+       13  B.Castellano     2890         15
+        7  L.Ferrante        980         14
+       19  V.Okonkwo        2150         13
+        4  D.Kessler        2475         12
+        6  P.Argyle         1980          9
+        5  M.Ostrander      2313          8
+       16  H.Sundstrom      1120          8
+       12  W.Hollinger      1560          7
+       14  E.Thackeray       810          5
+       10  S.Vandergrift     620          4
+       18  F.Larrabee        740          3
+
+
+The average salary for this dataset is 1248.53. While there are a couple outliers, most of the salaries are above 2000 with some even reaching 4000 and 5000. The top twenty players by home run numbers definitely have larger salaries. 
+This shows that if a baseball player can be skilled enough to hit many home runs, he has a great chance of increasing his salary.
+                Research Question: Who are the top 20 baseball players with the highest batting average?
+Rationale: Batting average is generally considered the premier stat for hitters, so the batters with the highest averages should have higher salaries.
+
+
+Player_ID    Player_Name  Salary  Batting_Average
+---------  -------------  ------  ---------------
+       11  N.Kowalczyk      5900             0.31
+        7  L.Ferrante        980            0.301
+       17  C.Beaumont       4600            0.295
+        8  K.Boudreau       4100            0.288
+       20  Y.Trentham       3980            0.284
+       15  G.Pemberton      3420            0.279
+        5  M.Ostrander      2313            0.273
+        1  J.Marsh          3300            0.272
+        2  T.Whitfield      2600            0.269
+       13  B.Castellano     2890            0.267
+        4  D.Kessler        2475             0.26
+       19  V.Okonkwo        2150            0.258
+        9  A.Feathering     3750            0.255
+       16  H.Sundstrom      1120            0.252
+        3  R.Colton         2500            0.249
+       12  W.Hollinger      1560            0.244
+        6  P.Argyle         1980            0.241
+       14  E.Thackeray       810            0.238
+       10  S.Vandergrift     620            0.223
+       18  F.Larrabee        740            0.219
+
+
+Surprisingly, there are a good amount of players with Salaries under 1000 with high batting averages.
+However, I think that these are outliers and do not represent the best hitters since all but one of the players shown with salaries above 1000 are significantly above 1000, and thus, the average of 1248.53.
+I would say that the players shown with low salaries did not get many at bats which means less chances to lower their averages. Further analysis, such as removing players below a certain total base number might be necessary.
+Overall, I think there is a correlation between batting average and salary, but it is not as strong as the relationship with home runs
+                       Research Question: Who are the top 20 baseball players with the most RBIs?
+      Rationale: RBIs are how you score in baseball, so the players with more of these should have high salaries.
+
+
+Player_ID    Player_Name  Salary  RBIs
+---------  -------------  ------  ----
+       11  N.Kowalczyk      5900   112
+        1  J.Marsh          3300   104
+       17  C.Beaumont       4600   101
+        8  K.Boudreau       4100    98
+       20  Y.Trentham       3980    92
+       15  G.Pemberton      3420    84
+        3  R.Colton         2500    73
+        9  A.Feathering     3750    70
+        2  T.Whitfield      2600    66
+       13  B.Castellano     2890    62
+       19  V.Okonkwo        2150    60
+        5  M.Ostrander      2313    58
+        7  L.Ferrante        980    55
+        4  D.Kessler        2475    50
+        6  P.Argyle         1980    41
+       16  H.Sundstrom      1120    35
+       12  W.Hollinger      1560    33
+       14  E.Thackeray       810    27
+       10  S.Vandergrift     620    22
+       18  F.Larrabee        740    19
+
+
+Sorting by this statistic shows a better correlation than between salary and batting average.
+Very few players among the top 20 players by RBI numbers have salaries below 2000. On the contrary, a lot of them have salaries above 4000 and even one reaching 6000. These salaries are way above the average of 1248.53
+Home Runs and RBI numbers have a better correlation to higher salaries than batting average.

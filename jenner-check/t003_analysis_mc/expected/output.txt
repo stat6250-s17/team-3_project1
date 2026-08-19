@@ -1,0 +1,122 @@
+   Research Question: How do the baseball players with the most hits compare in salary to those with the most walks?
+Rationale: Typically, hits are considered to be of greater value to baseall teams than walks.  However, due to the moneyball argument (a walk is as good as a hit) it would be interesting to see the salary comparison between the two stat categories.
+
+
+Player_ID  Hits  Salary
+---------  ----  ------
+       11   190    5900
+       17   182    4600
+        8   175    4100
+        5   169    2313
+       20   160    3980
+        1   153    3300
+       15   148    3420
+        9   140    3750
+       13   130    2890
+        4   128    2475
+
+... 10 more observations (showing 10 of 20)
+
+
+By calulating the mean salary for each category, we see that the top ten hit leaders made an average of $3,282,300, while the top ten walk leaders averaged a $2,861,300.  Thus there is a difference of $421,000.
+Although not by a large margin, the players with the most hits make more money than those who walk the most on average.
+
+Player_ID  Walks  Salary
+---------  -----  ------
+       11     82    5900
+        5     70    2313
+       17     68    4600
+        3     63    2500
+        8     61    4100
+       20     58    3980
+       15     55    3420
+        9     48    3750
+        7     44     980
+       13     41    2890
+
+... 10 more observations (showing 10 of 20)
+
+       Research Question: How does the salary for the top five free agents compare to the overall average salary?
+Rationale:  The highest paid players typically make more money than the average by a lot, so comparing the top salaries to the average would indicate how much more.
+
+
+Player_ID  Salary
+---------  ------
+       11    5900
+       17    4600
+        8    4100
+       20    3980
+        9    3750
+
+... 15 more observations (showing 5 of 20)
+
+
+The mean of the top five free agents by salary make an average of $5,210,000 while the overall average salary of the free agents is shown as $1,248,530.
+This shows that the top five free agents make over four times as much money as the average free agent.
+       Research Question: How does the salary for the top five free agents compare to the overall average salary?
+Rationale:  The highest paid players typically make more money than the average by a lot, so comparing the top salaries to the average would indicate how much more.
+
+                                                  The MEANS Procedure
+
+ Variable        N             Mean          Std Dev         Minimum          Maximum
+ ------------------------------------------------------------------------------------
+ Salary         20     2589.4000000     1428.7747198     620.0000000     5900.0000000
+ ------------------------------------------------------------------------------------
+
+
+The mean of the top five free agents by salary make an average of $5,210,000 while the overall average salary of the free agents is shown as $1,248,530.
+This shows that the top five free agents make over four times as much money as the average free agent.
+   Research Question: How many of the top 30 highest paid players are among the 30 players with the most runs scored?
+Rationale: Though home runs and RBIs are considered the most important baseball stats for a hitter to have, runs scored can be just as important for many reasons (i.e. getting on base, base running).  It will be interesting to test how much a team values runs scored in its salary.
+
+
+Player_ID  Runs
+---------  ----
+       11   105
+       17    98
+        8    92
+       20    84
+        9    71
+       15    76
+        1    69
+       13    63
+        2    58
+        3    54
+        4    59
+        5    87
+       19    55
+        6    44
+       12    39
+       16    42
+        7    61
+       14    33
+       18    25
+       10    28
+
+
+11 of the top 30 highest paid free agents are on the top 30 hits leaders list.
+This indicates roughly a third of the top hits leaders are paid among the highest.
+
+Player_ID  Salary
+---------  ------
+       11    5900
+       17    4600
+        8    4100
+       20    3980
+        9    3750
+       15    3420
+        1    3300
+       13    2890
+        2    2600
+        3    2500
+        4    2475
+        5    2313
+       19    2150
+        6    1980
+       12    1560
+       16    1120
+        7     980
+       14     810
+       18     740
+       10     620
+
