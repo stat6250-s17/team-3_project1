@@ -1,0 +1,16 @@
+
+Player_ID    Player_Name  Salary  Home_Runs  Batting_Average  RBIs
+---------  -------------  ------  ---------  ---------------  ----
+        1  J.Marsh          3300         31            0.272   104
+        2  T.Whitfield      2600         18            0.269    66
+        3  R.Colton         2500         17            0.249    73
+        4  D.Kessler        2475         12             0.26    50
+        5  M.Ostrander      2313          8            0.273    58
+        6  P.Argyle         1980          9            0.241    41
+        7  L.Ferrante        980         14            0.301    55
+        8  K.Boudreau       4100         22            0.288    98
+        9  A.Feathering     3750         16            0.255    70
+       10  S.Vandergrift     620          4            0.223    22
+
+... 10 more observations (showing 10 of 20)
+

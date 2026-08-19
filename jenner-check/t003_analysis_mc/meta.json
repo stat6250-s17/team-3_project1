@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_mc",
+  "source_file": "STAT6250-02_s17-team-3_project1_data_analysis_by_MC.sas",
+  "source_blob_sha": "846ea3371393a6f928ad4d1926f07b95f32b858e",
+  "source_commit": "217bd8f934e75596eab1baaf22b4dc2f81f0c242",
+  "notes": "Hits-vs-walks, top-five-salary, and top-30-runs research-question blocks (PROC SORT + PROC PRINT + PROC MEANS + TITLE/FOOTNOTE narrative). This file builds its own analytic dataset rather than %INCLUDEing the shared prep file; its PROC HTTP/PROC IMPORT fetch of Baseball_Salaries.xlsx is replaced with an inline DATALINES step carrying the same 16 columns and fabricated player rows. The dedupe step, RETAIN/KEEP build, and every PROC SORT/PRINT/MEANS/TITLE/FOOTNOTE statement after it are copied unchanged from the source file."
+}

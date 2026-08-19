@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Baseball_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote Baseball_raw (20 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Baseball_raw
+
+NOTE: Read 20 rows from Baseball_raw.
+NOTE: Wrote _null_ (20 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA Baseball_Salaries_analytic_file
+
+
+NOTE: Read 20 rows from Baseball_raw.
+NOTE: Wrote Baseball_Salaries_analytic_file (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Baseball_Salaries_analytic_file
+
+NOTE: Read 20 rows from Baseball_Salaries_analytic_file.
+NOTE: Wrote Home_Runs_temp (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Baseball_Salaries_analytic_file
+
+NOTE: Read 20 rows from Baseball_Salaries_analytic_file.
+NOTE: Wrote Batting_Average_temp (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Baseball_Salaries_analytic_file
+
+NOTE: Read 20 rows from Baseball_Salaries_analytic_file.
+NOTE: Wrote RBIs_temp (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=Baseball_Salaries_analytic_file
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
